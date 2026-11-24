@@ -11,10 +11,11 @@ PeelSec peels security one layer at a time: short explainers by Meni Tasa, one i
 | [`e12-private-ca`](e12-private-ca/) | Create your own certificate authority with OpenSSL | a small CA, a server and a client certificate, and local TLS and mTLS test servers |
 | [`e28-csr-explained`](e28-csr-explained/) | CSR explained: what a certificate request proves | a small test CA, its settings, and the keys and request for the last demo |
 | [`e30-code-signing`](e30-code-signing/) | How code signing works: sign your own script | a test CA, a test timestamp authority, and three test certificates |
+| [`e29-mtls-nginx`](e29-mtls-nginx/) | mTLS with nginx: only your clients get in, and nginx says 400: why, and shutting out one client | a test CA, a server and five test clients, nginx run from the lab's folder on 127.0.0.1 only, a stand-in app, and a switch for each demo's nginx settings |
 | [`e27-idor`](e27-idor/) | IDOR explained: change one number, see their data | Lab Shop, a small web shop on your own computer with two test users, the IDOR bug, a switch for the fix, and the test |
 | [`saml-lab`](saml-lab/) | The SAML videos | a small identity provider (Example Corp) and an app (Expenses) on your own computer, with every SAML setting and the checks you can switch off to see why they matter (Node.js) |
 
-E12, E28 and E30 are in the playlist [Certificates with OpenSSL](https://www.youtube.com/playlist?list=PLLS8NgEPSNY0).
+E12, E28, E30 and the nginx lab's two videos are in the playlist [Certificates with OpenSSL](https://www.youtube.com/playlist?list=PLLS8NgEPSNY0).
 
 ## Before you run anything
 

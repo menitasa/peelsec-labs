@@ -1,0 +1,3 @@
+# Made fresh by setup.sh: the test CAs, keys, certificates and logs
+work/
+*.p12
