@@ -1,0 +1,26 @@
+{
+  "name": "peelsec-shop-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PeelSec shop lab: Lab Shop, a made-up web shop on shop.test with two test users, for the web security explainers (E27 IDOR first).",
+  "type": "module",
+  "engines": {
+    "node": ">=26.10.0 <27"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "vitest run",
+    "test:ssrf": "vitest run ssrf"
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "express-session": "1.19.0",
+    "ipaddr.js": "2.5.0",
+    "undici": "8.10.2"
+  },
+  "devDependencies": {
+    "supertest": "7.3.1",
+    "vitest": "5.0.5"
+  }
+}
